@@ -1,0 +1,10 @@
+name: ara4871
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Textile Printing Organizer — textile printing organizer with cards, collections, records and shared responsibilities (ARA 4871, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4871:
+    main: src/main.cr
