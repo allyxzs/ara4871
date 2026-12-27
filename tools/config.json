@@ -1,0 +1,33 @@
+{
+ "n": 4871,
+ "name": "Textile Printing Organizer",
+ "function": "textile printing organizer with cards, collections, records and shared responsibilities",
+ "palette": "#e76f51",
+ "layout": "loom",
+ "port": 48710,
+ "defaults": [
+  24.0,
+  6.0,
+  2.0,
+  10.0
+ ],
+ "result": [
+  18.0,
+  1.8,
+  24.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (printed fabric projects)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"28\" y=\"24\" width=\"64\" height=\"64\" rx=\"8\" fill=\"none\" stroke=\"#e76f51\" stroke-width=\"6\"/><circle cx=\"48\" cy=\"44\" r=\"8\" fill=\"#e76f51\"/><circle cx=\"74\" cy=\"66\" r=\"10\" fill=\"none\" stroke=\"#e76f51\" stroke-width=\"5\"/><path d=\"M36 78 q10 -14 24 -6\" fill=\"none\" stroke=\"#e76f51\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
